@@ -1,0 +1,14 @@
+{
+  "name": "ai-personal-study-assistant",
+  "version": "1.0.0",
+  "description": "An AI-powered personal study assistant built with HTML, CSS, JavaScript and Node.js.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
